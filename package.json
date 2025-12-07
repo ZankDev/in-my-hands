@@ -1,0 +1,42 @@
+{
+  "name": "login-screen",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "start:tunnel": "expo start --tunnel",
+    "start:dev": "expo start --dev-client",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@expo-google-fonts/inter": "^0.4.2",
+    "@expo-google-fonts/manrope": "^0.4.2",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-navigation/native": "^7.1.21",
+    "@react-navigation/native-stack": "^7.8.0",
+    "@supabase/functions-js": "^2.86.0",
+    "@supabase/gotrue-js": "^2.86.0",
+    "@supabase/postgrest-js": "^2.86.0",
+    "@supabase/realtime-js": "^2.86.0",
+    "@supabase/storage-js": "^2.86.0",
+    "@supabase/supabase-js": "^2.86.0",
+    "dayjs": "^1.11.19",
+    "expo": "~54.0.25",
+    "expo-blur": "~15.0.7",
+    "expo-dev-client": "~6.0.18",
+    "expo-file-system": "~19.0.19",
+    "expo-in-app-purchases": "^14.5.0",
+    "expo-linear-gradient": "~15.0.7",
+    "expo-speech": "~14.0.7",
+    "expo-status-bar": "~3.0.8",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-gesture-handler": "~2.28.0",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.16.0",
+    "react-native-svg": "^15.15.0"
+  },
+  "private": true
+}
